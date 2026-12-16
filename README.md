@@ -100,7 +100,7 @@ Jordan University of Science and Technology (JUST)
 ## Contact
 
 - **Email:** [althaibimohammad@gmail.com](mailto:althaibimohammad@gmail.com)
-- **LinkedIn:** [Mohammad Althaibi](linkedin.com/in/mohammad-althaibi-51738b453)
+- **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/mohammad-althaibi-51738b453/)
 - **Location:** Amman, Jordan
 
 ---
