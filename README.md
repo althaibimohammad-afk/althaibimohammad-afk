@@ -4,7 +4,7 @@
 
 ### Workflow Automation Developer | n8n · AI Agents · Python · API Integrations
 
-I build portfolio automation systems that connect business workflows, APIs, AI models, and structured data.
+I build automation systems that connect business workflows, APIs, AI models, and structured data.
 
 [LinkedIn](https://www.linkedin.com/in/mohammad-al-thaibi-51738b453/) · [Email](mailto:althaibimohammad@gmail.com) · [Repositories](https://github.com/althaibimohammad-afk?tab=repositories)
 
