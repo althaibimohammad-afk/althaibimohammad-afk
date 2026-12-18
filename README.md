@@ -23,7 +23,7 @@ My portfolio focuses on end-to-end automation: receiving data, validating and tr
 | Area | Tools and concepts |
 |---|---|
 | Workflow automation | n8n, workflow orchestration, triggers, routing, scheduling, error workflows |
-| Programming & data | Python, JavaScript, pandas, SQL, JSON, CSV, data cleaning and validation |
+| Programming & data | Python, JavaScript, JSON, CSV, data cleaning and validation |
 | Web development | HTML, JavaScript, responsive interfaces, API integration |
 | Database & storage | SQLite, relational data modeling, SQL operations, persistent storage |
 | APIs & integration | REST APIs, HTTP requests, Webhooks, OAuth2, Basic Authentication, CORS |
