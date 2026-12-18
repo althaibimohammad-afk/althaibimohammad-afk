@@ -23,14 +23,33 @@ My portfolio focuses on end-to-end automation: receiving data, validating and tr
 | Area | Tools and concepts |
 |---|---|
 | Workflow automation | n8n, workflow orchestration, triggers, routing, scheduling, error workflows |
-| Programming & data | Python, JavaScript, pandas, JSON, CSV, data cleaning and validation |
-| APIs & integration | REST APIs, HTTP requests, Webhooks, OAuth2, API authentication |
+| Programming & data | Python, JavaScript, pandas, SQL, JSON, CSV, data cleaning and validation |
+| Web development | HTML, CSS, JavaScript, responsive interfaces, API integration |
+| Database & storage | SQLite, relational data modeling, SQL operations, persistent storage |
+| APIs & integration | REST APIs, HTTP requests, Webhooks, OAuth2, Basic Authentication, CORS |
 | AI integration | AI Agents, Google Gemini, structured data extraction, classification, confidence-based routing |
 | Google Workspace | Google Sheets, Gmail, Google Drive |
-| Reliability patterns | Duplicate detection, validation, human review, execution logs, error handling |
+| Reliability patterns | Duplicate detection, validation, appointment availability and conflict checks, human review, execution logs, error handling |
 | Development environment | Docker Desktop, Windows, Cloudflare Tunnel |
 
 ## Featured Projects
+
+### [APM — Smart Appointment Management System](https://github.com/althaibimohammad-afk/APM-Smart-Appointment-System)
+
+<p align="center">
+  <a href="https://github.com/althaibimohammad-afk/APM-Smart-Appointment-System">
+    <img src="https://raw.githubusercontent.com/althaibimohammad-afk/APM-Smart-Appointment-System/main/screenshoots/APM-Smart-Appointment-Showcase.png" alt="APM Smart Appointment Management System" width="90%">
+  </a>
+</p>
+
+An appointment booking and management system with a customer portal and a separate, protected admin dashboard. n8n orchestrates booking operations and API requests, while SQLite stores the system records.
+
+- Supports service browsing, availability checks, appointment creation, owner lookup, and cancellation.
+- Provides admin appointment and service management, customer records, reports, and activity logs.
+- Demonstrates scheduling rules, relational data handling, authentication, and workflow error handling.
+
+**Stack:** n8n · SQLite · HTML · CSS · JavaScript · Docker  
+**Skills demonstrated:** Workflow orchestration · Webhook/API integration · SQL and relational data · Booking validation · Access separation · Error handling
 
 ### [Medical Document Intelligence & Workflow Automation](https://github.com/althaibimohammad-afk/medical-document-intelligence)
 AI-assisted document intake and processing using n8n and Google Gemini.
@@ -78,6 +97,7 @@ An AI-assisted customer-support workflow for a sample Jordan-based electronics a
 
 ## What I Can Build
 
+- **Appointment and booking systems:** customer booking flows, availability checks, schedule management, and separate administrative operations.
 - **Business workflow automation:** connect forms, spreadsheets, email, and APIs to reduce repetitive manual work.
 - **AI-assisted document processing:** extract, classify, validate, and route information from business documents.
 - **Customer-support workflows:** automate inquiry intake, information lookups, and support-ticket creation.
@@ -100,7 +120,7 @@ Jordan University of Science and Technology (JUST)
 ## Contact
 
 - **Email:** [althaibimohammad@gmail.com](mailto:althaibimohammad@gmail.com)
-- **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/mohammad-althaibi-51738b453/)
+- **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/mohammad-al-thaibi-51738b453/)
 - **Location:** Amman, Jordan
 
 ---
