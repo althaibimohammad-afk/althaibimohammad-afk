@@ -24,7 +24,7 @@ My portfolio focuses on end-to-end automation: receiving data, validating and tr
 |---|---|
 | Workflow automation | n8n, workflow orchestration, triggers, routing, scheduling, error workflows |
 | Programming & data | Python, JavaScript, pandas, SQL, JSON, CSV, data cleaning and validation |
-| Web development | HTML, CSS, JavaScript, responsive interfaces, API integration |
+| Web development | HTML, JavaScript, responsive interfaces, API integration |
 | Database & storage | SQLite, relational data modeling, SQL operations, persistent storage |
 | APIs & integration | REST APIs, HTTP requests, Webhooks, OAuth2, Basic Authentication, CORS |
 | AI integration | AI Agents, Google Gemini, structured data extraction, classification, confidence-based routing |
@@ -36,11 +36,6 @@ My portfolio focuses on end-to-end automation: receiving data, validating and tr
 
 ### [APM — Smart Appointment Management System](https://github.com/althaibimohammad-afk/APM-Smart-Appointment-System)
 
-<p align="center">
-  <a href="https://github.com/althaibimohammad-afk/APM-Smart-Appointment-System">
-    <img src="https://raw.githubusercontent.com/althaibimohammad-afk/APM-Smart-Appointment-System/main/screenshoots/APM-Smart-Appointment-Showcase.png" alt="APM Smart Appointment Management System" width="90%">
-  </a>
-</p>
 
 An appointment booking and management system with a customer portal and a separate, protected admin dashboard. n8n orchestrates booking operations and API requests, while SQLite stores the system records.
 
