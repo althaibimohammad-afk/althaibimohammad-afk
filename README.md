@@ -4,7 +4,7 @@
 
 ### Workflow Automation Developer | n8n · AI Agents · Python · API Integrations
 
-I build automation systems that connect business workflows, APIs, AI models, and structured data.
+I build systems that answer customers, book appointments, and cut repetitive manual work.
 
 [LinkedIn](https://www.linkedin.com/in/mohammad-al-thaibi-51738b453/) · [Email](mailto:althaibimohammad@gmail.com) · [Repositories](https://github.com/althaibimohammad-afk?tab=repositories)
 
@@ -18,19 +18,16 @@ I am a **Cybersecurity bachelor's student at Jordan University of Science and Te
 
 My portfolio focuses on end-to-end automation: receiving data, validating and transforming it, connecting external services, handling exceptions, and producing traceable results. The projects below are **portfolio and demonstration builds** using sample or synthetic data; they are not presented as production deployments.
 
-## Technical Skills
+## What I Can Build
 
-| Area | Tools and concepts |
-|---|---|
-| Workflow automation | n8n, workflow orchestration, triggers, routing, scheduling, error workflows |
-| Programming & data | Python, JavaScript, JSON, CSV, data cleaning and validation |
-| Web development | HTML, JavaScript, responsive interfaces, API integration |
-| Database & storage | PostgreSQL, SQLite, relational data modeling, SQL operations, persistent storage |
-| APIs & integration | REST APIs, WhatsApp Cloud API, HTTP requests, Webhooks, OAuth2, Basic Authentication, CORS |
-| AI integration | AI Agents, Google Gemini, structured data extraction, classification, confidence-based routing |
-| Google Workspace | Google Sheets, Gmail, Google Drive |
-| Reliability patterns | Duplicate detection, validation, appointment availability and conflict checks, human review, execution logs, error handling |
-| Development environment | Docker Desktop, Windows, Cloudflare Tunnel |
+- **WhatsApp assistants:** answer customers, book appointments, and hand the chat to a person when needed.
+- **Appointment and booking systems:** customer booking flows, availability checks, schedule management, and separate administrative operations.
+- **Business workflow automation:** connect forms, spreadsheets, email, and APIs to reduce repetitive manual work.
+- **AI-assisted document processing:** extract, classify, validate, and route information from business documents.
+- **Customer-support workflows:** automate inquiry intake, information lookups, and support-ticket creation.
+- **Data quality pipelines:** clean datasets, detect invalid or duplicate records, and generate structured reports.
+- **API and webhook integrations:** connect services using authenticated requests and structured JSON payloads.
+- **Workflow reliability:** design validation paths, error handling, execution logs, duplicate checks, and human-review steps.
 
 ## Featured Projects
 
@@ -105,22 +102,16 @@ An AI-assisted customer-support workflow for a sample Jordan-based electronics a
 
 **Stack:** n8n · AI Agent · Google Gemini · Gmail · Google Sheets
 
-## What I Can Build
+## Technical Skills
 
-- **Appointment and booking systems:** customer booking flows, availability checks, schedule management, and separate administrative operations.
-- **Business workflow automation:** connect forms, spreadsheets, email, and APIs to reduce repetitive manual work.
-- **AI-assisted document processing:** extract, classify, validate, and route information from business documents.
-- **Customer-support workflows:** automate inquiry intake, information lookups, and support-ticket creation.
-- **Data quality pipelines:** clean datasets, detect invalid or duplicate records, and generate structured reports.
-- **API and webhook integrations:** connect services using authenticated requests and structured JSON payloads.
-- **Workflow reliability:** design validation paths, error handling, execution logs, duplicate checks, and human-review steps.
-
-## Current Learning Focus
-
-- Advanced n8n workflow design and error handling.
-- REST API and webhook integration patterns.
-- Python and JavaScript for data processing and automation.
-- More reliable AI-agent workflows with validation and human oversight.
+| Area | Tools |
+|---|---|
+| Automation | n8n, webhooks, scheduling, error workflows |
+| AI | Google Gemini, AI Agents, data extraction and classification |
+| Integrations | WhatsApp Cloud API, REST APIs, OAuth2, Gmail, Google Sheets, Google Drive |
+| Databases | PostgreSQL, SQLite |
+| Code | Python, JavaScript, HTML, CSS |
+| Running it | Docker |
 
 ## Education
 
@@ -129,14 +120,8 @@ Jordan University of Science and Technology (JUST)
 
 ## Contact
 
+**Have a repetitive task that takes your team's time?** [Email me a short description](mailto:althaibimohammad@gmail.com?subject=Automation%20project) of how you do it today, and I will tell you what can be automated.
+
 - **Email:** [althaibimohammad@gmail.com](mailto:althaibimohammad@gmail.com)
 - **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/mohammad-al-thaibi-51738b453/)
 - **Location:** Amman, Jordan
-
----
-
-<div align="center">
-
-*Building practical automation systems through continuous learning and portfolio projects.*
-
-</div>
