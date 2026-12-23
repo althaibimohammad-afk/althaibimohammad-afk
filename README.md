@@ -25,14 +25,29 @@ My portfolio focuses on end-to-end automation: receiving data, validating and tr
 | Workflow automation | n8n, workflow orchestration, triggers, routing, scheduling, error workflows |
 | Programming & data | Python, JavaScript, JSON, CSV, data cleaning and validation |
 | Web development | HTML, JavaScript, responsive interfaces, API integration |
-| Database & storage | SQLite, relational data modeling, SQL operations, persistent storage |
-| APIs & integration | REST APIs, HTTP requests, Webhooks, OAuth2, Basic Authentication, CORS |
+| Database & storage | PostgreSQL, SQLite, relational data modeling, SQL operations, persistent storage |
+| APIs & integration | REST APIs, WhatsApp Cloud API, HTTP requests, Webhooks, OAuth2, Basic Authentication, CORS |
 | AI integration | AI Agents, Google Gemini, structured data extraction, classification, confidence-based routing |
 | Google Workspace | Google Sheets, Gmail, Google Drive |
 | Reliability patterns | Duplicate detection, validation, appointment availability and conflict checks, human review, execution logs, error handling |
 | Development environment | Docker Desktop, Windows, Cloudflare Tunnel |
 
 ## Featured Projects
+
+### [Clinic Lead-to-Booking on WhatsApp](https://github.com/althaibimohammad-afk/clinic-whatsapp-booking)
+
+[![WhatsApp booking for clinics](https://raw.githubusercontent.com/althaibimohammad-afk/clinic-whatsapp-booking/main/docs/screenshots/cover-en.png)](https://github.com/althaibimohammad-afk/clinic-whatsapp-booking)
+
+A WhatsApp assistant for a sample dental clinic. It answers patients in Arabic, books real free times, and hands the chat to staff when needed.
+
+- Books, moves, and cancels appointments, while PostgreSQL rejects overlapping bookings.
+- Uses Gemini only to understand messages; times, prices, and answers come from the database.
+- Sends medical questions to a staff desk, where replies reach the patient's WhatsApp.
+- Accepts only messages signed by Meta, and drops duplicates.
+- Passed 14 of 14 end-to-end tests with simulated Meta and Gemini services; booking and cancelling also worked over real WhatsApp.
+
+**Stack:** n8n · PostgreSQL · WhatsApp Cloud API · Google Gemini · JavaScript · Docker  
+**Demo:** [65-second video](https://github.com/althaibimohammad-afk/clinic-whatsapp-booking/blob/main/docs/video/demo-en.mp4)
 
 ### [APM — Smart Appointment Management System](https://github.com/althaibimohammad-afk/APM-Smart-Appointment-System)
 
