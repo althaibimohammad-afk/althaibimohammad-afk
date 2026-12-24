@@ -49,7 +49,6 @@ A follow-up system for a sample real estate agency. It saves every website reque
 
 ### [Clinic Lead-to-Booking on WhatsApp](https://github.com/althaibimohammad-afk/clinic-whatsapp-booking)
 
-[![WhatsApp booking for clinics](https://raw.githubusercontent.com/althaibimohammad-afk/clinic-whatsapp-booking/main/docs/screenshots/cover-en.png)](https://github.com/althaibimohammad-afk/clinic-whatsapp-booking)
 
 A WhatsApp assistant for a sample dental clinic. It answers patients in Arabic, books real free times, and hands the chat to staff when needed.
 
