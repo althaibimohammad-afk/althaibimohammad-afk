@@ -21,6 +21,7 @@ My portfolio focuses on end-to-end automation: receiving data, validating and tr
 ## What I Can Build
 
 - **WhatsApp assistants:** answer customers, book appointments, and hand the chat to a person when needed.
+- **CRM and lead follow-up:** save website leads in HubSpot, alert the sales team on WhatsApp, and escalate when nobody calls.
 - **Appointment and booking systems:** customer booking flows, availability checks, schedule management, and separate administrative operations.
 - **Business workflow automation:** connect forms, spreadsheets, email, and APIs to reduce repetitive manual work.
 - **AI-assisted document processing:** extract, classify, validate, and route information from business documents.
@@ -30,6 +31,21 @@ My portfolio focuses on end-to-end automation: receiving data, validating and tr
 - **Workflow reliability:** design validation paths, error handling, execution logs, duplicate checks, and human-review steps.
 
 ## Featured Projects
+
+### [Lead Follow-up in HubSpot and WhatsApp](https://github.com/althaibimohammad-afk/lead-followup-hubspot-whatsapp)
+
+[![Lead follow-up in HubSpot and WhatsApp](https://raw.githubusercontent.com/althaibimohammad-afk/lead-followup-hubspot-whatsapp/main/docs/screenshots/cover-en.png)](https://github.com/althaibimohammad-afk/lead-followup-hubspot-whatsapp)
+
+A follow-up system for a sample real estate agency. It saves every website request, files it in HubSpot, alerts an agent on WhatsApp, and tells the manager when nobody has called in time.
+
+- Saves the request first, so nothing is lost when HubSpot, WhatsApp, or the AI is down.
+- Uses Gemini to summarize the message; fixed rules in PostgreSQL decide hot, warm, or cold.
+- Matches HubSpot contacts by email and looks up deals first, so retries make no duplicates.
+- Reads the lead status back from HubSpot and escalates late leads from the agent to the manager.
+- Passed 19 of 19 end-to-end tests with simulated services; it was then run by hand with real HubSpot, Gemini, and WhatsApp.
+
+**Stack:** n8n · PostgreSQL · HubSpot API · WhatsApp Cloud API · Google Gemini · JavaScript · Docker  
+**Demo:** [65-second video](https://github.com/althaibimohammad-afk/lead-followup-hubspot-whatsapp/blob/main/docs/video/demo-en.mp4)
 
 ### [Clinic Lead-to-Booking on WhatsApp](https://github.com/althaibimohammad-afk/clinic-whatsapp-booking)
 
@@ -108,7 +124,7 @@ An AI-assisted customer-support workflow for a sample Jordan-based electronics a
 |---|---|
 | Automation | n8n, webhooks, scheduling, error workflows |
 | AI | Google Gemini, AI Agents, data extraction and classification |
-| Integrations | WhatsApp Cloud API, REST APIs, OAuth2, Gmail, Google Sheets, Google Drive |
+| Integrations | WhatsApp Cloud API, HubSpot CRM, REST APIs, OAuth2, Gmail, Google Sheets, Google Drive |
 | Databases | PostgreSQL, SQLite |
 | Code | Python, JavaScript, HTML, CSS |
 | Running it | Docker |
